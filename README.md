@@ -1,15 +1,5 @@
 <p align="center">
-  <a href="https://getartcraft.com/">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="docs/brand/artcraft-logo-white.svg">
-      <img alt="ArtCraft" src="docs/brand/artcraft-logo.svg" width="200">
-    </picture>
-  </a>
-</p>
-
-
-<p align="center">
-  <img src="assets/app-icon/hicolor/256x256/apps/ai.storyteller.pdfcraft.png" width="128" height="128" alt="PDFMASTER icon">
+  <img src="assets/app-icon/hicolor/256x256/apps/ai.storyteller.pdfcraft.png?v=2" width="128" height="128" alt="PDFMASTER icon">
 </p>
 
 <h1 align="center">PDFMASTER</h1>
