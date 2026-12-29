@@ -6405,34 +6405,6 @@ dependencies = [
 ]
 
 [[package]]
-name = "pdfcraft"
-version = "0.23.1"
-dependencies = [
- "craft",
- "craft-nightly",
- "craft-update",
- "eframe",
- "egui",
- "egui_kittest",
- "fmv-macos-events",
- "log",
- "pdfcraft-automation",
- "pdfcraft-engine",
- "pdfcraft-platform",
- "pdfcraft-ui-egui",
- "pollster 1.0.1",
- "raw-window-handle",
- "rfd",
- "serde_json",
- "uds_windows",
- "wayland-client",
- "wayland-protocols",
- "winit",
- "winresource",
- "winsafe",
-]
-
-[[package]]
 name = "pdfcraft-a11y"
 version = "0.23.1"
 dependencies = [
@@ -7028,6 +7000,34 @@ dependencies = [
  "pdfcraft-model",
  "proptest",
  "thiserror 2.0.21",
+]
+
+[[package]]
+name = "pdfmaster"
+version = "0.23.1"
+dependencies = [
+ "craft",
+ "craft-nightly",
+ "craft-update",
+ "eframe",
+ "egui",
+ "egui_kittest",
+ "fmv-macos-events",
+ "log",
+ "pdfcraft-automation",
+ "pdfcraft-engine",
+ "pdfcraft-platform",
+ "pdfcraft-ui-egui",
+ "pollster 1.0.1",
+ "raw-window-handle",
+ "rfd",
+ "serde_json",
+ "uds_windows",
+ "wayland-client",
+ "wayland-protocols",
+ "winit",
+ "winresource",
+ "winsafe",
 ]
 
 [[package]]

@@ -1,0 +1,54 @@
+name: Release PDFMASTER
+
+on:
+  push:
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+jobs:
+  build:
+    name: Build PDFMASTER (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - os: windows-latest
+            target: x86_64-pc-windows-msvc
+            artifact: PDFMASTER-windows-x86_64.exe
+            bin: target/release/pdfmaster.exe
+          - os: macos-latest
+            target: aarch64-apple-darwin
+            artifact: PDFMASTER-macos-arm64
+            bin: target/release/pdfmaster
+          - os: ubuntu-latest
+            target: x86_64-unknown-linux-gnu
+            artifact: PDFMASTER-linux-x86_64
+            bin: target/release/pdfmaster
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Install Rust toolchain
+        uses: dtolnay/rust-toolchain@stable
+
+      - name: Install Linux system dependencies
+        if: matrix.os == 'ubuntu-latest'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libgtk-3-dev libxcb-render0-dev libxcb-shape0-dev libxcb-xfixes0-dev libxkbcommon-dev libssl-dev
+
+      - name: Build PDFMASTER (release)
+        run: cargo build --release -p pdfmaster
+
+      - name: Prepare release artifact
+        shell: bash
+        run: cp "${{ matrix.bin }}" "${{ matrix.artifact }}"
+
+      - name: Upload build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: ${{ matrix.artifact }}
+          path: ${{ matrix.artifact }}

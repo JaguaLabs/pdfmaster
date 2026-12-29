@@ -27,7 +27,7 @@ pub use crate::agent_settings::{AgentPrefs, CONNECT_AGENTS, SETTINGS_FILE, read_
 /// The id the ArtCraft Launcher's app list names PdfCraft by (its catalog id).
 pub const LAUNCHER_APP_ID: &str = "pdfcraft";
 /// The app's name in messages and its default agent folder (`Documents/ArtCraft/Agents/PdfCraft`).
-pub const APP_NAME: &str = "PdfCraft";
+pub const APP_NAME: &str = "PDFMASTER";
 /// The id of the Preferences page of the agent settings, and the key they sit under in its draft.
 pub const PAGE: &str = "integrations";
 /// The page's title in Preferences, as the other Craft apps name it.
