@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/app-icon/hicolor/256x256/apps/ai.storyteller.pdfcraft.png?v=2" width="128" height="128" alt="PDFMASTER icon">
+  <img src="assets/app-icon/pdfmaster-icon.png" width="128" height="128" alt="PDFMASTER icon">
 </p>
 
 <h1 align="center">PDFMASTER</h1>
